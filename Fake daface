@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scal>
+<title>BY MYATT K</title>
+
+<style>
+body{
+background:#000;
+color:#fff;
+font-family:monospace;
+text-align:center;
+margin:0;
+padding:20px;
+}
+
+img{
+width:320px;
+max-width:90%;
+border-radius:15px;
+box-shadow:0 0 30px #fff;
+}
+
+h1{
+font-size:50px;
+text-shadow:0 0 20px #fff;
+letter-spacing:5px;
+}
+
+.box{
+width:90%;
+max-width:700px;
+margin:30px auto;
+padding:30px;
+border:1px solid #fff;
+box-shadow:0 0 15px #fff;
+}
+
+.frase{
+font-size:28px;
+line-height:50px;
+}
+
+.ref{
+margin-top:20px;
+font-size:18px;
+opacity:.8;
+}
+</style>
+</head>
+<body>
+
+<img src="logo.jpg">
+
+<h1>BY MYATT K</h1>
+
+<div class="box">
+<div class="frase">
+SE DEUS É POR NÓS,<br>
